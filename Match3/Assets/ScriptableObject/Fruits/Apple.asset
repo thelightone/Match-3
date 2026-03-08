@@ -1,0 +1,16 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc50931e2a6dca44fb0370bfe35fb0fd, type: 3}
+  m_Name: Apple
+  m_EditorClassIdentifier: Assembly-CSharp::FruitData
+  _type: 0
+  _prefab: {fileID: 8547154353545369662, guid: 46474e27fca71a643aa38ae3f7cc9d06, type: 3}

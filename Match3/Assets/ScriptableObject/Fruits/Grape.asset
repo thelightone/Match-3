@@ -1,0 +1,16 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc50931e2a6dca44fb0370bfe35fb0fd, type: 3}
+  m_Name: Grape
+  m_EditorClassIdentifier: Assembly-CSharp::FruitData
+  _type: 2
+  _prefab: {fileID: 7907431095647965144, guid: 704615605606b1048924e4115fe58270, type: 3}
